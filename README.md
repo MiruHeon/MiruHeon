@@ -1,8 +1,8 @@
 <div align="center">
   <h1>About me</h1>
-  SRIHS 122th Infosec
-  Aviation Embedded Engineer
-  winAPI & DirectX
+  SRIHS 122th Infosec<br>
+  Aviation Embedded Engineer<br>
+  winAPI & DirectX<br>
 
   <h1>Just Studying..</h1>
 
