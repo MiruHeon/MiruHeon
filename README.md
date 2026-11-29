@@ -10,6 +10,4 @@
   ![My Skills](https://skillicons.dev/icons?i=git,figma,discord,aws,gcp,raspberrypi,qt&theme=dark)
   <br>
   And Aerospace!
-  <br><br>
-  <img src="https://github.com/MiruHeon/Normal-Project/blob/main/f-15k.png?raw=true" width="800px">
 </div>
