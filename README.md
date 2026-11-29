@@ -1,5 +1,4 @@
 <div align="center">
-  
   <h1>About me</h1>
   SRIHS 122th Infosec
 
@@ -12,6 +11,6 @@
   ![My Skills](https://skillicons.dev/icons?i=aws,gcp,raspberrypi,qt,vercel&theme=dark)
   <br>
   And Aerospace!
-  <br>
+  <br><br>
   <img src="https://github.com/MiruHeon/Normal-Project/blob/main/f-15k.png?raw=true" width="800px">
 </div>
